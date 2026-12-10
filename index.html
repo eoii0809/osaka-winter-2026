@@ -1,0 +1,2368 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大阪冬日六日遊 2026｜12月26日–31日 家庭行程攻略</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111B2B'/%3E%3Cpath d='M32 10v44M10 32h44M16.4 16.4l31.2 31.2M47.6 16.4L16.4 47.6' stroke='%23E8C988' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <meta name="description" content="2026年12月26日（星期六）至12月31日（星期四）大阪六日五夜冬日家庭旅遊行程網頁，涵蓋大阪城、道頓堀、心齋橋、黑門市場、梅田藍天大廈、海遊館、阿倍野Harukas及御堂筋彩燈。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #FAF8F4;
+      --bg-subtle: #F2EEE6;
+      --bg-surface: #FFFFFF;
+      --bg-midnight: #111B2B;
+      --bg-midnight-soft: #1B2940;
+      --ink-primary: #1B2430;
+      --ink-secondary: #4B5565;
+      --ink-muted: #707B8C;
+      --ink-on-dark: #F7F4EE;
+      --ink-on-dark-muted: #B9C4D6;
+      --crimson: #9F2436;
+      --crimson-hover: #831B2A;
+      --crimson-soft: #FBF0F1;
+      --gold: #C29140;
+      --gold-light: #E8C988;
+      --gold-soft: #FBF5E8;
+      --pine: #1F4E42;
+      --pine-soft: #EEF6F3;
+      --border-soft: rgba(27, 36, 48, 0.09);
+      --border-strong: rgba(27, 36, 48, 0.16);
+      --shadow-sm: 0 2px 10px rgba(17, 27, 43, 0.04);
+      --shadow-md: 0 12px 32px rgba(17, 27, 43, 0.08);
+      --shadow-lg: 0 20px 50px rgba(17, 27, 43, 0.14);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      --font-sans: "Noto Sans TC", "PingFang HK", "Hiragino Sans CNS", "Microsoft JhengHei", sans-serif;
+      --font-display: "Cormorant Garamond", Georgia, serif;
+      --container-max: 1180px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.75;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      position: relative;
+      min-height: 82vh;
+      display: flex;
+      align-items: flex-end;
+      background-color: var(--bg-midnight);
+      color: var(--ink-on-dark);
+      overflow: hidden;
+      padding: 104px 0 68px;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      opacity: 0.42;
+      transform: scale(1.03);
+      transition: transform 8s ease-out;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(17, 27, 43, 0.65) 0%, rgba(17, 27, 43, 0.50) 42%, rgba(17, 27, 43, 0.94) 100%),
+        radial-gradient(circle at 80% 25%, rgba(194, 145, 64, 0.22), transparent 52%);
+      pointer-events: none;
+    }
+
+    #snowCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .hero-topbar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 5;
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      color: var(--ink-on-dark);
+    }
+
+    .brand-mark svg {
+      color: var(--gold-light);
+      flex-shrink: 0;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .snow-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--ink-on-dark);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .snow-toggle:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: var(--gold-light);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 4;
+      width: 100%;
+    }
+
+    .hero-eyebrow {
+      font-family: var(--font-display);
+      font-size: 18px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 5.2vw, 4.15rem);
+      font-weight: 900;
+      line-height: 1.18;
+      letter-spacing: 0.04em;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+      max-width: 16ch;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 1.8vw, 1.16rem);
+      color: var(--ink-on-dark-muted);
+      max-width: 640px;
+      margin-bottom: 32px;
+      line-height: 1.8;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 44px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--crimson);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--crimson-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(194, 145, 64, 0.14);
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      border: 1px solid rgba(232, 201, 136, 0.45);
+      backdrop-filter: blur(8px);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-gold-outline:hover {
+      background: rgba(194, 145, 64, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .hero-meta-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .hero-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hero-meta-label {
+      font-size: 12.5px;
+      letter-spacing: 0.08em;
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+
+    .hero-meta-value {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    /* ================= STICKY DAY NAV ================= */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 4px 18px rgba(17, 27, 43, 0.04);
+    }
+
+    .sticky-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+    }
+
+    .day-nav-list {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding: 2px 0;
+      flex: 1;
+    }
+
+    .day-nav-list::-webkit-scrollbar {
+      display: none;
+    }
+
+    .day-nav-link {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: transparent;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .day-nav-link:hover {
+      background: var(--bg-subtle);
+      color: var(--ink-primary);
+    }
+
+    .day-nav-link.active {
+      background: var(--bg-midnight);
+      color: #FFFFFF;
+      border-color: var(--bg-midnight);
+    }
+
+    .day-nav-link .nav-sub {
+      font-size: 12px;
+      opacity: 0.78;
+      font-weight: 400;
+    }
+
+    .progress-pill {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--pine-soft);
+      color: var(--pine);
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(31, 78, 66, 0.16);
+    }
+
+    /* ================= SECTIONS ================= */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      font-weight: 800;
+      color: var(--ink-primary);
+      letter-spacing: 0.03em;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .section-lead {
+      color: var(--ink-secondary);
+      max-width: 680px;
+      font-size: 15.5px;
+    }
+
+    /* ================= OVERVIEW GRID ================= */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+
+    .overview-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 22px 22px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .overview-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(159, 36, 54, 0.28);
+    }
+
+    .overview-card.featured-day {
+      background: linear-gradient(155deg, #131E30 0%, #1D2D46 100%);
+      color: var(--ink-on-dark);
+      border-color: rgba(232, 201, 136, 0.35);
+    }
+
+    .overview-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .overview-day-num {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--crimson);
+    }
+
+    .overview-card.featured-day .overview-day-num {
+      color: var(--gold-light);
+    }
+
+    .overview-date {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .overview-card.featured-day .overview-date {
+      color: var(--ink-on-dark-muted);
+    }
+
+    .overview-title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .overview-stops {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    .overview-card.featured-day .overview-stops {
+      color: var(--ink-on-dark-muted);
+    }
+
+    /* ================= CALLOUT BANNERS ================= */
+    .callout-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .callout-box {
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      border: 1px solid var(--border-soft);
+    }
+
+    .callout-box.gold-theme {
+      background: linear-gradient(135deg, #152134 0%, #1F3049 100%);
+      color: var(--ink-on-dark);
+      border-color: rgba(232, 201, 136, 0.3);
+    }
+
+    .callout-box.pine-theme {
+      background: var(--pine-soft);
+      color: var(--ink-primary);
+      border-color: rgba(31, 78, 66, 0.16);
+    }
+
+    .callout-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .callout-box.gold-theme .callout-icon {
+      background: rgba(232, 201, 136, 0.16);
+      color: var(--gold-light);
+    }
+
+    .callout-box.pine-theme .callout-icon {
+      background: rgba(31, 78, 66, 0.12);
+      color: var(--pine);
+    }
+
+    .callout-box h3 {
+      font-family: var(--font-serif);
+      font-size: 17.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .callout-box p {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .callout-box.gold-theme p {
+      color: var(--ink-on-dark-muted);
+    }
+
+    .callout-box.pine-theme p {
+      color: var(--ink-secondary);
+    }
+
+    /* ================= DAY SECTIONS ================= */
+    .day-section {
+      padding: 58px 0;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .day-header-left {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .day-tag-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .day-code {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: #FFFFFF;
+      background: var(--crimson);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .day-date-full {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--pine);
+      letter-spacing: 0.03em;
+    }
+
+    .day-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      font-weight: 800;
+      color: var(--ink-primary);
+      line-height: 1.3;
+    }
+
+    .day-area-note {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      background: var(--bg-subtle);
+      padding: 9px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-soft);
+      max-width: 420px;
+    }
+
+    /* ================= SLOT CARDS ================= */
+    .slots-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .slot-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .slot-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .slot-card.is-checked {
+      opacity: 0.88;
+      border-color: rgba(31, 78, 66, 0.35);
+    }
+
+    .slot-card.midosuji-showcase {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      background: linear-gradient(145deg, #101A29 0%, #1C2D47 100%);
+      color: var(--ink-on-dark);
+      border: 1px solid rgba(232, 201, 136, 0.35);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .slot-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #1C2636;
+    }
+
+    .slot-card.midosuji-showcase .slot-media {
+      aspect-ratio: auto;
+      min-height: 360px;
+      height: 100%;
+    }
+
+    .slot-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .slot-card:hover .slot-media img {
+      transform: scale(1.04);
+    }
+
+    .period-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .period-morning {
+      background: rgba(251, 245, 232, 0.94);
+      color: #8A5D14;
+    }
+
+    .period-afternoon {
+      background: rgba(238, 246, 243, 0.94);
+      color: var(--pine);
+    }
+
+    .period-evening {
+      background: rgba(17, 27, 43, 0.9);
+      color: var(--gold-light);
+      border: 1px solid rgba(232, 201, 136, 0.35);
+    }
+
+    .must-visit-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(159, 36, 54, 0.92);
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+    }
+
+    .slot-body {
+      padding: 22px 22px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 12px;
+    }
+
+    .slot-card.midosuji-showcase .slot-body {
+      padding: 32px 34px;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .slot-time-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .slot-card.midosuji-showcase .slot-time-row {
+      color: var(--gold-light);
+    }
+
+    .slot-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--ink-primary);
+    }
+
+    .slot-card.midosuji-showcase .slot-title {
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      color: #FFFFFF;
+    }
+
+    .slot-desc {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      line-height: 1.75;
+      flex: 1;
+    }
+
+    .slot-card.midosuji-showcase .slot-desc {
+      color: var(--ink-on-dark-muted);
+      font-size: 15px;
+    }
+
+    .midosuji-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin: 4px 0;
+    }
+
+    .midosuji-fact-item {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(232, 201, 136, 0.25);
+      border-radius: var(--radius-sm);
+      padding: 11px 12px;
+    }
+
+    .midosuji-fact-label {
+      font-size: 11.5px;
+      color: var(--gold-light);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .midosuji-fact-val {
+      font-size: 14px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .slot-tip {
+      font-size: 13px;
+      line-height: 1.6;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-canvas);
+      color: var(--ink-secondary);
+      border-left: 3px solid var(--gold);
+    }
+
+    .slot-card.midosuji-showcase .slot-tip {
+      background: rgba(194, 145, 64, 0.14);
+      color: #F4EAD6;
+      border-left-color: var(--gold-light);
+    }
+
+    .slot-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+      margin-top: auto;
+    }
+
+    .slot-card.midosuji-showcase .slot-actions {
+      border-top-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+    }
+
+    .link-btn:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+      background: var(--crimson-soft);
+    }
+
+    .link-btn.map-btn {
+      background: var(--pine-soft);
+      border-color: rgba(31, 78, 66, 0.24);
+      color: var(--pine);
+    }
+
+    .link-btn.map-btn:hover {
+      background: var(--pine);
+      color: #FFFFFF;
+      border-color: var(--pine);
+    }
+
+    .slot-card.midosuji-showcase .link-btn {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: #FFFFFF;
+    }
+
+    .slot-card.midosuji-showcase .link-btn:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #111B2B;
+    }
+
+    .check-btn {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+      transition: all 0.2s ease;
+    }
+
+    .check-btn:hover {
+      border-color: var(--pine);
+      color: var(--pine);
+    }
+
+    .check-btn.checked {
+      background: var(--pine);
+      color: #FFFFFF;
+      border-color: var(--pine);
+    }
+
+    .slot-card.midosuji-showcase .check-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.2);
+      color: var(--ink-on-dark-muted);
+    }
+
+    .slot-card.midosuji-showcase .check-btn.checked {
+      background: var(--gold-light);
+      color: #111B2B;
+      border-color: var(--gold-light);
+    }
+
+    /* ================= PRACTICAL INFO ================= */
+    .practical-section {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border-soft);
+      padding: 80px 0;
+    }
+
+    .info-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .info-tab-btn {
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .info-tab-btn:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+
+    .info-tab-btn.active {
+      background: var(--crimson);
+      color: #FFFFFF;
+      border-color: var(--crimson);
+    }
+
+    .practical-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .practical-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .practical-card.hidden-by-filter {
+      display: none;
+    }
+
+    .practical-card-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .practical-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .icon-crimson { background: var(--crimson-soft); color: var(--crimson); }
+    .icon-pine { background: var(--pine-soft); color: var(--pine); }
+    .icon-gold { background: var(--gold-soft); color: #9A6B19; }
+    .icon-navy { background: #EAEEF5; color: var(--bg-midnight); }
+
+    .practical-card h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .practical-card .sub-label {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .practical-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .practical-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      line-height: 1.72;
+    }
+
+    .practical-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .practical-list strong {
+      color: var(--ink-primary);
+      font-weight: 700;
+    }
+
+    .weather-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      background: var(--bg-canvas);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      border: 1px solid var(--border-soft);
+    }
+
+    .weather-stat {
+      text-align: center;
+    }
+
+    .weather-stat .val {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--bg-midnight);
+      display: block;
+    }
+
+    .weather-stat .lbl {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: var(--bg-midnight);
+      color: var(--ink-on-dark-muted);
+      padding: 52px 0 42px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer-brand h4 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .footer-brand p {
+      font-size: 13.5px;
+      max-width: 540px;
+      line-height: 1.7;
+    }
+
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(232, 201, 136, 0.4);
+      color: var(--gold-light);
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .back-to-top:hover {
+      background: rgba(232, 201, 136, 0.14);
+      transform: translateY(-2px);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .slots-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .slot-card.midosuji-showcase {
+        grid-template-columns: 1fr;
+      }
+      .slot-card.midosuji-showcase .slot-media {
+        min-height: 280px;
+        aspect-ratio: 16 / 9;
+      }
+      .overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        min-height: 76vh;
+        padding: 96px 0 48px;
+      }
+      .hero-meta-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .progress-pill {
+        display: none;
+      }
+      .overview-grid,
+      .callout-grid,
+      .slots-grid,
+      .practical-grid {
+        grid-template-columns: 1fr;
+      }
+      .midosuji-facts {
+        grid-template-columns: 1fr;
+      }
+      .slot-card.midosuji-showcase .slot-body {
+        padding: 24px 22px;
+      }
+      .section {
+        padding: 52px 0;
+      }
+      .day-section {
+        padding: 44px 0;
+      }
+      .practical-card {
+        padding: 22px 20px;
+      }
+      .container {
+        padding: 0 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      #snowCanvas { display: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HERO HEADER ================= -->
+  <header class="hero" id="top">
+    <img
+      class="hero-bg"
+      src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Dotonbori_at_night.JPG/1280px-Dotonbori_at_night.JPG"
+      alt="大阪道頓堀冬日璀璨夜景"
+      referrerpolicy="no-referrer"
+      loading="eager"
+    />
+    <div class="hero-scrim"></div>
+    <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+    <div class="hero-topbar">
+      <div class="container hero-topbar-inner">
+        <a href="#top" class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+          </svg>
+          <span>OSAKA WINTER 2026</span>
+        </a>
+        <div class="topbar-actions">
+          <button type="button" id="snowToggleBtn" class="snow-toggle" aria-pressed="true">
+            <span id="snowToggleIcon">❄</span>
+            <span id="snowToggleText">飄雪效果：開</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-eyebrow">December 26 – 31, 2026 · Osaka Family Guide</div>
+      <h1 class="hero-title">大阪冬日六日遊</h1>
+      <p class="hero-subtitle">
+        2026年12月26日（星期六）至12月31日（星期四），橫跨聖誕餘韻與大除夕的六日五夜家庭寫意之旅。走訪歷史名城、世界級海遊館、道頓堀美食夜市、300米高空夜景，並於12月30日晚上壓軸漫步全長4公里的「御堂筋彩燈」。
+      </p>
+      <div class="hero-cta-row">
+        <a href="#day-1" class="btn-primary">
+          <span>開始瀏覽每日行程</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+        <a href="#midosuji-highlight" class="btn-gold-outline">
+          <span>✨ 12月30日御堂筋彩燈亮點</span>
+        </a>
+        <a href="#practical-guide" class="btn-gold-outline">
+          <span>家庭交通・住宿與衣著攻略</span>
+        </a>
+      </div>
+
+      <div class="hero-meta-strip">
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">出發及回程日期</span>
+          <span class="hero-meta-value">2026年12月26日（六）– 31日（四）</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">旅程天數</span>
+          <span class="hero-meta-value">6日5夜（大除夕晚機返港）</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">必賞冬日彩燈</span>
+          <span class="hero-meta-value">御堂筋彩燈（展期至12月31日）</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label">建議氣溫參考</span>
+          <span class="hero-meta-value">約 3°C – 10°C（乾爽寒冷）</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= STICKY NAVIGATION ================= -->
+  <nav class="sticky-nav" aria-label="每日行程快速導覽">
+    <div class="container sticky-nav-inner">
+      <div class="day-nav-list" id="dayNavList">
+        <a href="#overview" class="day-nav-link active" data-target="overview">行程總覽</a>
+        <a href="#day-1" class="day-nav-link" data-target="day-1">Day 1 <span class="nav-sub">12/26 六</span></a>
+        <a href="#day-2" class="day-nav-link" data-target="day-2">Day 2 <span class="nav-sub">12/27 日</span></a>
+        <a href="#day-3" class="day-nav-link" data-target="day-3">Day 3 <span class="nav-sub">12/28 一</span></a>
+        <a href="#day-4" class="day-nav-link" data-target="day-4">Day 4 <span class="nav-sub">12/29 二</span></a>
+        <a href="#day-5" class="day-nav-link" data-target="day-5">Day 5 ✨ <span class="nav-sub">12/30 三</span></a>
+        <a href="#day-6" class="day-nav-link" data-target="day-6">Day 6 <span class="nav-sub">12/31 四</span></a>
+        <a href="#practical-guide" class="day-nav-link" data-target="practical-guide">實用資訊</a>
+      </div>
+      <div class="progress-pill" id="checklistCounter" title="點擊景點卡片上的按鈕記錄已確認或已到訪景點">
+        <span>行程清單：</span><strong id="checkedCount">0</strong> / 18
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= SECTION: OVERVIEW ================= -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">6-Day Itinerary At A Glance</div>
+          <h2 class="section-title">六日行程路線總覽</h2>
+          <p class="section-lead">
+            按大阪地理分區編排，大幅減少拉車與轉線奔波，並貼心配合年末日本景點休館及商場營業時間，適合一家大細從容慢遊。點擊任何一日卡片即可跳轉至詳細行程。
+          </p>
+        </div>
+
+        <div class="overview-grid">
+          <a href="#day-1" class="overview-card">
+            <div class="overview-top">
+              <span class="overview-day-num">DAY 01</span>
+              <span class="overview-date">12月26日（星期六）</span>
+            </div>
+            <div class="overview-title">抵埗大阪・心齋橋與道頓堀初探</div>
+            <div class="overview-stops">關西機場抵埗 ➔ 心齋橋筋商店街 ➔ 道頓堀運河夜景與固力果打卡</div>
+          </a>
+
+          <a href="#day-2" class="overview-card">
+            <div class="overview-top">
+              <span class="overview-day-num">DAY 02</span>
+              <span class="overview-date">12月27日（星期日）</span>
+            </div>
+            <div class="overview-title">歷史名城大阪城・梅田空中冬夜</div>
+            <div class="overview-stops">大阪城公園及天守閣（休館前入內）➔ HEP FIVE 梅田商圈 ➔ 梅田藍天大廈展望台</div>
+          </a>
+
+          <a href="#day-3" class="overview-card">
+            <div class="overview-top">
+              <span class="overview-day-num">DAY 03</span>
+              <span class="overview-date">12月28日（星期一）</span>
+            </div>
+            <div class="overview-title">大阪灣海遊館親子日・冬日燈海</div>
+            <div class="overview-stops">海洋世界海遊館 ➔ 天保山大摩天輪及美食橫丁 ➔ 難波公園冬日燈海與晚餐</div>
+          </a>
+
+          <a href="#day-4" class="overview-card">
+            <div class="overview-top">
+              <span class="overview-day-num">DAY 04</span>
+              <span class="overview-date">12月29日（星期二）</span>
+            </div>
+            <div class="overview-title">黑門市場饗宴・新世界與300米高空</div>
+            <div class="overview-stops">黑門市場年末掃街 ➔ 新世界與通天閣 ➔ 天王寺／阿倍野 Harukas 300 夜景</div>
+          </a>
+
+          <a href="#day-5" class="overview-card featured-day">
+            <div class="overview-top">
+              <span class="overview-day-num">DAY 05 · 壓軸之夜</span>
+              <span class="overview-date">12月30日（星期三）</span>
+            </div>
+            <div class="overview-title">獅子殿祈福・掃貨・御堂筋夢幻彩燈</div>
+            <div class="overview-stops">難波八阪神社 ➔ 大丸心齋橋年末最後衝刺 ➔ 壓軸漫步「御堂筋彩燈」光之大道</div>
+          </a>
+
+          <a href="#day-6" class="overview-card">
+            <div class="overview-top">
+              <span class="overview-day-num">DAY 06 · 回程</span>
+              <span class="overview-date">12月31日（星期四）</span>
+            </div>
+            <div class="overview-title">古巷手信・臨空城掃貨・滿載返港</div>
+            <div class="overview-stops">法善寺橫丁與難波買手信 ➔ 臨空城 Rinku Outlets ➔ 關西機場免稅店及回程</div>
+          </a>
+        </div>
+
+        <div class="callout-grid">
+          <div class="callout-box gold-theme">
+            <div class="callout-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div>
+              <h3>12月30日壓軸亮點：御堂筋彩燈（Midosuji Illumination）</h3>
+              <p>
+                大阪冬季最具代表性的光之大道，由阪神前一路點亮至難波西口，<strong>展期舉辦至 12月31日</strong>，每晚約 <strong>17:00 – 01:00</strong> 亮燈且<strong>免費入場</strong>。已特別安排於12月30日（星期三）晚上從容漫步欣賞，為旅程留住最璀璨的冬日回憶。
+              </p>
+            </div>
+          </div>
+
+          <div class="callout-box pine-theme">
+            <div class="callout-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <div>
+              <h3>貼心避雷：配合日本年末休館時間</h3>
+              <p>
+                <strong>大阪城天守閣</strong>每年於 <strong>12月28日至1月1日休館</strong>，因此特意將大阪城編排在 <strong>Day 2（12月27日星期日）上午</strong>，確保大家可順利入館登頂！另外12月31日大除夕市區百貨多提早打烊，下午改往臨近機場的臨空城 Outlet 最順路寫意。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAY 1 ================= -->
+    <section class="day-section" id="day-1">
+      <div class="container">
+        <div class="day-header">
+          <div class="day-header-left">
+            <div class="day-tag-row">
+              <span class="day-code">DAY 01</span>
+              <span class="day-date-full">2026年12月26日（星期六）</span>
+            </div>
+            <h2 class="day-title">抵埗大阪・心齋橋與道頓堀繁華初體驗</h2>
+          </div>
+          <div class="day-area-note">
+            <strong>行程節奏：</strong>關西機場 ➔ 難波／心齋橋一帶。首日不趕行程，以室內商店街及運河美食為主，輕鬆適應冬日氣溫。
+          </div>
+        </div>
+
+        <div class="slots-grid">
+          <!-- Day 1 Morning -->
+          <article class="slot-card" data-spot-id="d1-am">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Nankai_50000_series_50002F.jpg/1280px-Nankai_50000_series_50002F.jpg"
+                alt="南海電鐵機場特急 Rapi:t 列車"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-morning">上午 Morning</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：09:30 – 13:00</span>
+                <span>關西機場 ➔ 大阪市區</span>
+              </div>
+              <h3 class="slot-title">抵達關西國際機場（KIX）＆ 機場特急前往市區</h3>
+              <p class="slot-desc">
+                辦理入境及領取行李後，視乎入住區域選乘「南海電鐵 Rapi:t」特急直達難波（約38分鐘），或 JR Haruka 直達天王寺／大阪站。先前往酒店寄存行李或辦理入住，輕裝出發展開旅程。
+              </p>
+              <div class="slot-tip">
+                <strong>家庭貼士：</strong>預先填好 Visit Japan Web 截圖 QR Code；Rapi:t 全車對號座並設大型行李架，帶小朋友或長者極為舒適。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.nankai.co.jp/en_railway/traffic/express/rapit.html" target="_blank" rel="noopener noreferrer">南海特急官網 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Osaka+Japan" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d1-am">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 1 Afternoon -->
+          <article class="slot-card" data-spot-id="d1-pm">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shinsaibashi-suji_Shopping_Street_20190201.jpg/1280px-Shinsaibashi-suji_Shopping_Street_20190201.jpg"
+                alt="大阪心齋橋筋商店街"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-afternoon">下午 Afternoon</span>
+              <span class="must-visit-badge">必去景點</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：14:00 – 17:30</span>
+                <span>心齋橋站步行即達</span>
+              </div>
+              <h3 class="slot-title">心齋橋筋商店街</h3>
+              <p class="slot-desc">
+                全長約600米的全天候有蓋商店街，無懼冬日寒風或微雨。匯聚逾180間日系服飾、藥妝店、精品雜貨、Disney Store 與人氣甜點店，可先添置暖包、手套等禦寒小物，歎杯暖笠笠的咖啡歇腳。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>沿街商舖多支援護照免稅服務；若想逛特色小店，亦可順道步行5分鐘到相鄰的「美國村」。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://global.shinsaibashi.or.jp/en/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Shinsaibashi-suji+Shopping+Street+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d1-pm">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 1 Evening -->
+          <article class="slot-card" data-spot-id="d1-ev">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Osaka_Dotonbori_Ebisu_Bridge.jpg/1280px-Osaka_Dotonbori_Ebisu_Bridge.jpg"
+                alt="大阪道頓堀戎橋與固力果跑跑人招牌"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-evening">晚上 Evening</span>
+              <span class="must-visit-badge">必去景點</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：18:00 – 21:00</span>
+                <span>由心齋橋向南步行即達</span>
+              </div>
+              <h3 class="slot-title">道頓堀運河夜景 &amp; 固力果跑跑人</h3>
+              <p class="slot-desc">
+                大阪最具代表性的美食與霓虹地標！在戎橋上與第六代固力果跑跑人招牌合照打卡，欣賞巨型螃蟹、章魚等立體招牌倒映運河。晚餐推薦熱騰騰的大阪燒、章魚燒、蟹道樂火鍋或拉麵。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>冬夜運河邊較大風，拍完合照可沿道頓堀水上觀光步道（Tombori Riverwalk）漫步，氣氛一流。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://osaka-info.jp/en/spot/dotonbori/" target="_blank" rel="noopener noreferrer">官方介紹 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Dotonbori+Ebisu+Bridge+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d1-ev">加入清單</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAY 2 ================= -->
+    <section class="day-section" id="day-2">
+      <div class="container">
+        <div class="day-header">
+          <div class="day-header-left">
+            <div class="day-tag-row">
+              <span class="day-code">DAY 02</span>
+              <span class="day-date-full">2026年12月27日（星期日）</span>
+            </div>
+            <h2 class="day-title">歷史名城巡禮・梅田360度空中夜景</h2>
+          </div>
+          <div class="day-area-note">
+            <strong>行程節奏：</strong>大阪城公園 ➔ 梅田北區。特意安排於大阪城12月28日休館前參觀天守閣，下午至晚上集中於梅田區。
+          </div>
+        </div>
+
+        <div class="slots-grid">
+          <!-- Day 2 Morning -->
+          <article class="slot-card" data-spot-id="d2-am">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Osaka_Castle_02bs3200.jpg/1280px-Osaka_Castle_02bs3200.jpg"
+                alt="大阪城天守閣與護城河"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-morning">上午 Morning</span>
+              <span class="must-visit-badge">必去景點</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：09:30 – 12:30</span>
+                <span>谷町四丁目站／森之宮站</span>
+              </div>
+              <h3 class="slot-title">大阪城公園 &amp; 大阪城天守閣</h3>
+              <p class="slot-desc">
+                日本三大名城之一，由豐臣秀吉修築起基。漫步氣勢宏偉的護城河與巨石城牆，進入天守閣內認識戰國歷史文物，再登上8樓展望台遠眺大阪城公園與現代都市天際線的古今交錯。
+              </p>
+              <div class="slot-tip">
+                <strong>重要提醒：</strong>天守閣 <strong>12月28日–1月1日休館</strong>，今日（12月27日）為今趟行程入館最佳日子！園內設有小火車接駁，長者小朋友免行長路。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.osakacastle.net/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Osaka+Castle+Main+Tower+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d2-am">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 2 Afternoon -->
+          <article class="slot-card" data-spot-id="d2-pm">
+            <div class="slot-media">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/07/HEP_FIVE_Ferris_Wheel._Osaka%2C_Kansai_region%2C_Island_of_Honshu%2C_Japan.jpg"
+                alt="梅田 HEP FIVE 紅色摩天輪"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-afternoon">下午 Afternoon</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：13:30 – 17:00</span>
+                <span>JR大阪站／梅田站</span>
+              </div>
+              <h3 class="slot-title">HEP FIVE 紅色摩天輪 &amp; 梅田商圈</h3>
+              <p class="slot-desc">
+                午後移師大阪北區繁華心臟「梅田」。先於阪急百貨或 Grand Front Osaka 歎個豐富午餐與下午茶，再逛地標商場 HEP FIVE，一家人坐上鮮紅摩天輪在半空輕鬆飽覽梅田城景。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>梅田地下街四通八達且暖氣充足，行街不怕寒風；商場樓層多設休息區及人氣日式甜品店。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://osaka-info.jp/en/spot/hep-five/" target="_blank" rel="noopener noreferrer">官方介紹 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=HEP+FIVE+Ferris+Wheel+Umeda+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d2-pm">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 2 Evening -->
+          <article class="slot-card" data-spot-id="d2-ev">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Umeda_Sky_Building%2C_Osaka%2C_November_2016_-01.jpg/1280px-Umeda_Sky_Building%2C_Osaka%2C_November_2016_-01.jpg"
+                alt="大阪梅田藍天大廈建築外貌"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-evening">晚上 Evening</span>
+              <span class="must-visit-badge">必去景點</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：17:30 – 20:30</span>
+                <span>JR大阪站步行約9分鐘</span>
+              </div>
+              <h3 class="slot-title">梅田藍天大廈・空中庭園展望台</h3>
+              <p class="slot-desc">
+                獲選為世界建築地標之一的雙塔大樓！乘搭懸空玻璃扶手電梯直上39至40樓，踏上173米高空的360度環形露天展望台，俯瞰淀川與大阪璀璨夜景。落樓後可到地下室「瀧見小路」昭和懷舊美食街食晚飯。
+              </p>
+              <div class="slot-tip">
+                <strong>冬日貼士：</strong>頂層露天步道風勢頗大，緊記戴好頸巾及冷帽；室內40樓亦設有落地玻璃咖啡座供暖身賞景。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.skybldg.co.jp/en/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Umeda+Sky+Building+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d2-ev">加入清單</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAY 3 ================= -->
+    <section class="day-section" id="day-3">
+      <div class="container">
+        <div class="day-header">
+          <div class="day-header-left">
+            <div class="day-tag-row">
+              <span class="day-code">DAY 03</span>
+              <span class="day-date-full">2026年12月28日（星期一）</span>
+            </div>
+            <h2 class="day-title">大阪灣海洋親子日・難波冬日星光燈海</h2>
+          </div>
+          <div class="day-area-note">
+            <strong>行程節奏：</strong>大阪港天保山海灣區 ➔ 難波公園。全天大部分時間為室內及觀景體驗，輕鬆老少咸宜。
+          </div>
+        </div>
+
+        <div class="slots-grid">
+          <!-- Day 3 Morning -->
+          <article class="slot-card" data-spot-id="d3-am">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kaiyukan_Manta_and_Whale_shark.JPG/1280px-Kaiyukan_Manta_and_Whale_shark.JPG"
+                alt="大阪海遊館巨型太平洋水槽鯨鯊與魔鬼魚"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-morning">上午 Morning</span>
+              <span class="must-visit-badge">必去景點</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：10:00 – 13:00</span>
+                <span>地鐵中央線「大阪港站」步行5分鐘</span>
+              </div>
+              <h3 class="slot-title">海洋世界海遊館（大阪海遊館）</h3>
+              <p class="slot-desc">
+                世界最大級別水族館之一，以「環太平洋火山帶」為主題。順着螺旋斜道由8樓緩步往下，近距離欣賞巨型太平洋水槽中悠然暢泳的鯨鯊、魔鬼魚、企鵝、海豹與夢幻水母館，室內恆溫舒適，一家大細必愛！
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>年末人流較多，強烈建議提前於海遊館官網預購指定時段電子門票，免去現場排隊購票。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.kaiyukan.com/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Osaka+Aquarium+Kaiyukan+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d3-am">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 3 Afternoon -->
+          <article class="slot-card" data-spot-id="d3-pm">
+            <div class="slot-media">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Tempozan_Ferris_Wheel_in_Osaka_at_Dusk.jpg"
+                alt="黃昏時分的大阪天保山大摩天輪"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-afternoon">下午 Afternoon</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：13:15 – 17:30</span>
+                <span>海遊館旁步行2分鐘</span>
+              </div>
+              <h3 class="slot-title">天保山大摩天輪 &amp; 天保山購物中心</h3>
+              <p class="slot-desc">
+                步出海遊館即可在相鄰的「天保山購物中心」內「浪花美食橫丁」享用午膳，一次過歎盡北極星蛋包飯、自由軒咖喱或串炸。午後乘搭112.5米高的天保山大摩天輪，飽覽大阪灣及明石海峽大橋遠景，17:00點燈後更可順道欣賞海遊館廣場20米冬日聖誕樹！
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>摩天輪設有普通車廂及全透明底部車廂，膽大的家庭成員可挑戰透明車廂！海邊風大注意保暖。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://osaka-info.jp/en/spot/tempozan-ferris-wheel/" target="_blank" rel="noopener noreferrer">官方介紹 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Tempozan+Giant+Ferris+Wheel+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d3-pm">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 3 Evening -->
+          <article class="slot-card" data-spot-id="d3-ev">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/150328_Namba_Parks_Osaka_Japan03bs3.jpg/1280px-150328_Namba_Parks_Osaka_Japan03bs3.jpg"
+                alt="大阪難波公園層疊式空中花園建築"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-evening">晚上 Evening</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：18:30 – 21:00</span>
+                <span>南海難波站直結</span>
+              </div>
+              <h3 class="slot-title">難波公園（Namba Parks）冬日燈海 &amp; 晚餐</h3>
+              <p class="slot-desc">
+                返回市中心難波，順道漫步難波公園層疊式空中花園——每年11月至翌年2月舉辦免費「難波光旅」燈飾，瀑布光幕與閃爍星河極具冬日氣氛！園內6樓餐廳區雲集壽喜燒、和牛燒肉、天婦羅及日式洋食，一家人圍爐吃頓豐富晚餐。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>「難波光旅」展期橫跨整個12月下旬至2月中旬，每晚17:00至24:00免費開放，吃完晚飯散步消食一流。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://nambaparks.com/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Namba+Parks+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d3-ev">加入清單</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAY 4 ================= -->
+    <section class="day-section" id="day-4">
+      <div class="container">
+        <div class="day-header">
+          <div class="day-header-left">
+            <div class="day-tag-row">
+              <span class="day-code">DAY 04</span>
+              <span class="day-date-full">2026年12月29日（星期二）</span>
+            </div>
+            <h2 class="day-title">大阪廚房美食掃街・懷舊下町與300米高空日落</h2>
+          </div>
+          <div class="day-area-note">
+            <strong>行程節奏：</strong>日本橋黑門市場 ➔ 新世界通天閣 ➔ 天王寺阿倍野。一路向南順線遊覽，節奏由地道街頭延展至摩天高空。
+          </div>
+        </div>
+
+        <div class="slots-grid">
+          <!-- Day 4 Morning -->
+          <article class="slot-card" data-spot-id="d4-am">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kuromon-ichiba_in_201408.JPG/1280px-Kuromon-ichiba_in_201408.JPG"
+                alt="大阪黑門市場熱鬧商店街景象"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-morning">上午 Morning</span>
+              <span class="must-visit-badge">必去景點</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：09:30 – 12:00</span>
+                <span>地鐵日本橋站10號出口步行2分鐘</span>
+              </div>
+              <h3 class="slot-title">黑門市場</h3>
+              <p class="slot-desc">
+                有「大阪的廚房」美譽、擁有逾二百年歷史的傳統市場，12月底正值日本年末辦年貨高峰，氣氛格外熱鬧！必試即烤神戶牛／和牛串、新鮮海膽刺身、炭燒大帆立貝、關東煮、濃厚豆漿及當造日本甜美士多啤梨。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>建議早上9:30–10:30到達避開正午極度擁擠；部分熟食檔只收現金，緊記帶備適量日圓紙幣並於指定堂食區享用。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://kuromon.com/en/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Kuromon+Ichiba+Market+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d4-am">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 4 Afternoon -->
+          <article class="slot-card" data-spot-id="d4-pm">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Night_of_Tsutenkaku_%26_Shinsekai_Osaka_2026-11.jpg/1280px-Night_of_Tsutenkaku_%26_Shinsekai_Osaka_2026-11.jpg"
+                alt="大阪新世界商圈與通天閣地標"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-afternoon">下午 Afternoon</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：13:00 – 16:30</span>
+                <span>地鐵惠美須町站／動物園前站</span>
+              </div>
+              <h3 class="slot-title">新世界 &amp; 通天閣 &amp; 天王寺公園</h3>
+              <p class="slot-desc">
+                走進充滿昭和懷舊色彩的大阪下町「新世界」，仰望極具代表性的「通天閣」與五光十色的懷舊招牌，必試香脆熱辣的大阪名物「元祖串炸」（記得醬汁不可二次沾點！）。之後漫步相鄰的天王寺公園草坪「TEN-SHIBA」歎杯咖啡休息。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>由新世界步行約10–12分鐘即可穿過天王寺公園直達阿倍野 Harukas，路程平坦好行。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.tsutenkaku.co.jp/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Tsutenkaku+Shinsekai+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d4-pm">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 4 Evening -->
+          <article class="slot-card" data-spot-id="d4-ev">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Abeno_Harukas_SKY_GARDEN_300_2014.jpg/1280px-Abeno_Harukas_SKY_GARDEN_300_2014.jpg"
+                alt="大阪阿倍野 Harukas 300 展望台空中庭園"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-evening">晚上 Evening</span>
+              <span class="must-visit-badge">必去景點</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：16:45 – 20:30</span>
+                <span>JR／地鐵天王寺站直達</span>
+              </div>
+              <h3 class="slot-title">天王寺／阿倍野 Harukas 300 展望台</h3>
+              <p class="slot-desc">
+                高達300米的關西最高摩天大樓！於12月底日落（約16:55）前乘高速升降機直上58至60樓「Harukas 300」全落地玻璃迴廊，一次飽覽橘紅夕陽、魔幻藍調與萬家燈火夜景。落樓即可於近鐵百貨美食樓層或對面阿倍野 Q's Mall 歎晚飯兼掃貨。
+              </p>
+              <div class="slot-tip">
+                <strong>家庭優勢：</strong>全室內恆溫暖氣觀景走廊，比露天展望台更暖和舒適，特別適合長者與小朋友細賞冬夜美景！
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.abenoharukas-300.jp/en/observatory/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Abeno+Harukas+300+Observatory+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d4-ev">加入清單</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAY 5 ================= -->
+    <section class="day-section" id="day-5">
+      <div class="container">
+        <div class="day-header">
+          <div class="day-header-left">
+            <div class="day-tag-row">
+              <span class="day-code">DAY 05 · 壓軸亮點</span>
+              <span class="day-date-full">2026年12月30日（星期三）</span>
+            </div>
+            <h2 class="day-title">祈福獅子殿・年末掃貨・御堂筋彩燈壓軸夜</h2>
+          </div>
+          <div class="day-area-note">
+            <strong>行程節奏：</strong>難波八阪神社 ➔ 心齋橋百貨 ➔ 御堂筋光之大道。今日為最後一個完整市區日，晚上專屬預留予壓軸「御堂筋彩燈」。
+          </div>
+        </div>
+
+        <div class="slots-grid">
+          <!-- Day 5 Morning -->
+          <article class="slot-card" data-spot-id="d5-am">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Eye_of_the_Lion_at_Namba_Yasaka_Shrine%2C_Osaka.jpg/1280px-Eye_of_the_Lion_at_Namba_Yasaka_Shrine%2C_Osaka.jpg"
+                alt="大阪難波八阪神社巨型獅子殿"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-morning">上午 Morning</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：09:30 – 12:00</span>
+                <span>地鐵難波站／大國町站步行約7分鐘</span>
+              </div>
+              <h3 class="slot-title">難波八阪神社 &amp; 千日前道具屋筋</h3>
+              <p class="slot-desc">
+                歲末前往大阪人氣極高的「難波八阪神社」，在氣勢震懾、高約12米的巨型張口獅子殿前祈求來年吸走厄運、招來勝運與健康。參拜後可散步至附近「千日前道具屋筋商店街」，逛逛精緻日式碗碟、廚具與仿真食物模型。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>神社免費入場且佔地小巧，極易拍照打卡；年末神社已有迎新裝飾，順道求個新年御守做手信。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://nambayasaka.jp/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Namba+Yasaka+Shrine+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d5-am">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 5 Afternoon -->
+          <article class="slot-card" data-spot-id="d5-pm">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/DAIMARU_Shinsaibashi_Store_Main_Building.jpg/1280px-DAIMARU_Shinsaibashi_Store_Main_Building.jpg"
+                alt="大阪大丸心齋橋百貨本館外觀"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-afternoon">下午 Afternoon</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：13:00 – 17:15</span>
+                <span>地鐵心齋橋站直達</span>
+              </div>
+              <h3 class="slot-title">大丸心齋橋 &amp; 心齋橋 PARCO 年末掃貨</h3>
+              <p class="slot-desc">
+                把握大除夕前一日各大百貨正常營業的黃金時間！大丸心齋橋本館雲集精品名牌、美妝專櫃、Pokémon Center DX 及高質超市甜點；毗連的心齋橋 PARCO 則有 Chiikawa、吉卜力橡子共和國及潮流選物店，一家大細各得其所，集中辦理退稅最方便。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>大丸心齋橋正門正對御堂筋大道，傍晚17:00逛完走出商場即可無縫銜接欣賞御堂筋彩燈！
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.daimaru.co.jp/shinsaibashi/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Daimaru+Shinsaibashi+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d5-pm">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 5 Evening — FEATURED SHOWCASE: MIDOSUJI ILLUMINATION -->
+          <article class="slot-card midosuji-showcase" id="midosuji-highlight" data-spot-id="d5-ev">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2019_Osaka_City_Midosuji_illumination01-r.jpg/1280px-2019_Osaka_City_Midosuji_illumination01-r.jpg"
+                alt="大阪御堂筋彩燈璀璨冬日樹燈海夜景"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-evening">12月30日晚上 · 壓軸亮點</span>
+              <span class="must-visit-badge">免費入場</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：17:30 – 21:30</span>
+                <span>御堂筋大道（心齋橋 ➔ 難波西口路段）</span>
+              </div>
+              <h3 class="slot-title">御堂筋彩燈（Midosuji Illumination）</h3>
+              <p class="slot-desc">
+                曾獲健力士世界紀錄認證的大阪冬日王牌盛事！全長約4公里的御堂筋銀杏大道化身為璀璨光之長廊，各路段以不同主題色調點亮整排樹冠，配上年末節慶燈飾與建築投影，浪漫氣氛無與倫比。特別安排於 <strong>12月30日（星期三）晚上</strong> 悠閒漫步——由大丸心齋橋起步向南散步至難波西口，沿途盡情影靚相，隨後於難波或法善寺附近享用旅途告別大餐！
+              </p>
+
+              <div class="midosuji-facts">
+                <div class="midosuji-fact-item">
+                  <span class="midosuji-fact-label">活動展期</span>
+                  <span class="midosuji-fact-val">舉辦至 12月31日</span>
+                </div>
+                <div class="midosuji-fact-item">
+                  <span class="midosuji-fact-label">每日亮燈時間</span>
+                  <span class="midosuji-fact-val">約 17:00 – 01:00</span>
+                </div>
+                <div class="midosuji-fact-item">
+                  <span class="midosuji-fact-label">入場費用</span>
+                  <span class="midosuji-fact-val">全程免費入場</span>
+                </div>
+              </div>
+
+              <div class="slot-tip">
+                <strong>賞燈路線建議：</strong>御堂筋心齋橋至難波段商舖林立、行人路寬敞平整，沿路隨時可入餐廳或咖啡店暖身；建議於大丸心齋橋前及難波交界拍攝長街縱深光海，效果最震撼！
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.hikari-kyoen.com/en/core/midosuji/" target="_blank" rel="noopener noreferrer">大阪光之饗宴官網 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Midosuji+Boulevard+Shinsaibashi+to+Namba+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d5-ev">加入清單</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DAY 6 ================= -->
+    <section class="day-section" id="day-6">
+      <div class="container">
+        <div class="day-header">
+          <div class="day-header-left">
+            <div class="day-tag-row">
+              <span class="day-code">DAY 06 · 回程</span>
+              <span class="day-date-full">2026年12月31日（星期四・大除夕）</span>
+            </div>
+            <h2 class="day-title">古巷手信補貨・臨空城掃貨・圓滿返港</h2>
+          </div>
+          <div class="day-area-note">
+            <strong>行程節奏：</strong>難波法善寺退房寄存 ➔ 臨空城 Outlet（距機場僅1站）➔ 關西國際機場晚機回程。
+          </div>
+        </div>
+
+        <div class="slots-grid">
+          <!-- Day 6 Morning -->
+          <article class="slot-card" data-spot-id="d6-am">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Hozenji_Yokocho_at_night.jpg/1280px-Hozenji_Yokocho_at_night.jpg"
+                alt="大阪法善寺橫丁青石板小巷與紅燈籠"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-morning">上午 Morning</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：09:30 – 12:00</span>
+                <span>難波站步行5分鐘</span>
+              </div>
+              <h3 class="slot-title">法善寺橫丁 &amp; 難波手信最後採購</h3>
+              <p class="slot-desc">
+                享用早餐並整理行李退房。上午抽空漫步鬧市中的靜謐石板小巷「法善寺橫丁」，向滿身青苔的水掛不動尊澆水祈福，感受濃厚大除夕古韻；再到難波地下街或南海難波站買齊即焗老爺爺芝士蛋糕與日式甜點手信。
+              </p>
+              <div class="slot-tip">
+                <strong>大除夕貼士：</strong>12月31日不少市區百貨會提早關門或休息，建議把行李一併帶上南海電鐵直接前往臨空城站寄存。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://osaka-info.jp/en/spot/hozenji-yokocho/" target="_blank" rel="noopener noreferrer">官方介紹 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Hozenji+Yokocho+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d6-am">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 6 Afternoon -->
+          <article class="slot-card" data-spot-id="d6-pm">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rinku_premium_outlets01s3200.jpg/1280px-Rinku_premium_outlets01s3200.jpg"
+                alt="大阪臨空城 Rinku Premium Outlets 海濱購物村"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-afternoon">下午 Afternoon</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：13:00 – 16:45</span>
+                <span>臨空城站（Rinku-Town）步行6分鐘</span>
+              </div>
+              <h3 class="slot-title">臨空城 Rinku Premium Outlets</h3>
+              <p class="slot-desc">
+                距離關西國際機場僅一個電車站（約6分鐘車程）的大型海濱 Outlet！雲集超過250個國際名牌、日系服飾、運動品牌與童裝，海景美食廣場視野開揚，作最後輕鬆掃貨兼寫意午茶，時間極易掌握。
+              </p>
+              <div class="slot-tip">
+                <strong>貼士：</strong>車站及 Outlet 場內均設大量投幣式大型行李寄存櫃及人工寄存處；請留意12月31日大除夕場內可能提早於18:00關門（以官網公佈為準）。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.premiumoutlets.co.jp/en/rinku/" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Rinku+Premium+Outlets+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d6-pm">加入清單</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Day 6 Evening -->
+          <article class="slot-card" data-spot-id="d6-ev">
+            <div class="slot-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Kansai_Airport_terminal_1_%2Cfrom_the_top_of_observation_hall_%22sky_view%22_%2816041786233%29.jpg/1280px-Kansai_Airport_terminal_1_%2Cfrom_the_top_of_observation_hall_%22sky_view%22_%2816041786233%29.jpg"
+                alt="日本關西國際機場一號客運大樓"
+                referrerpolicy="no-referrer"
+              />
+              <span class="period-badge period-evening">晚上 Evening · 回程</span>
+            </div>
+            <div class="slot-body">
+              <div class="slot-time-row">
+                <span>建議時段：起飛前約 3 小時抵達機場</span>
+                <span>由臨空城站乘電車約 6 分鐘直達</span>
+              </div>
+              <h3 class="slot-title">關西國際機場（KIX）免稅店 &amp; 返港回程</h3>
+              <p class="slot-desc">
+                乘搭南海電鐵或 JR 僅一站即抵達關西國際機場辦理登機及行李寄艙。完成出境手續後，可逛逛翻新後的國際線免稅區，最後補貨 ROYCE' 生朱古力、白色戀人、東京香蕉及各款清酒美妝，帶着滿滿笑聲與冬日回憶乘機返港！
+              </p>
+              <div class="slot-tip">
+                <strong>回程貼士：</strong>大除夕機場出境人流較多，建議至少提前2.5至3小時到達機場，並把所有液體、布甸類及免稅消耗品妥善放進寄艙行李。
+              </div>
+              <div class="slot-actions">
+                <a class="link-btn" href="https://www.kansai-airport.or.jp/tc/" target="_blank" rel="noopener noreferrer">關西機場官網 ↗</a>
+                <a class="link-btn map-btn" href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1+Osaka" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+                <button type="button" class="check-btn" data-check="d6-ev">加入清單</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRACTICAL INFO SECTION ================= -->
+    <section class="practical-section" id="practical-guide">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Essential Family Travel Guide</div>
+          <h2 class="section-title">實用資訊與行前攻略</h2>
+          <p class="section-lead">
+            因應同行人數尚未最終落實，以下交通及住宿建議特意保持彈性並以家庭舒適度為先，同時整理12月底大阪天氣衣著、購物退稅、冬日必食清單及年末行前注意事項。
+          </p>
+        </div>
+
+        <div class="info-tabs" role="tablist" aria-label="篩選實用資訊分類">
+          <button type="button" class="info-tab-btn active" data-filter="all">全部攻略</button>
+          <button type="button" class="info-tab-btn" data-filter="transport">交通與住宿</button>
+          <button type="button" class="info-tab-btn" data-filter="weather">天氣與衣著</button>
+          <button type="button" class="info-tab-btn" data-filter="shopfood">購物與美食</button>
+          <button type="button" class="info-tab-btn" data-filter="tips">行前提示</button>
+        </div>
+
+        <div class="practical-grid">
+          <!-- Card 1: Transport -->
+          <div class="practical-card" data-category="transport">
+            <div class="practical-card-head">
+              <div class="practical-icon icon-navy" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M8 17l-2 4M16 17l2 4M9 14h.01M15 14h.01"/></svg>
+              </div>
+              <div>
+                <h3>交通建議（適合家庭・彈性方案）</h3>
+                <div class="sub-label">機場接駁、地鐵動線與人數彈性選擇</div>
+              </div>
+            </div>
+            <ul class="practical-list">
+              <li><strong>機場往返市區：</strong>住難波／心齋橋首選<strong>南海電鐵 Rapi:t</strong>（約38分鐘直達，對號座最舒服）；住天王寺／梅田可選 <strong>JR Haruka</strong> 或直達酒店門口的<strong>利木津巴士</strong>，免卻搬行李轉車之苦。</li>
+              <li><strong>多人同行／老幼隨行備案：</strong>如最終人數達4人或以上、或攜帶多件大型行李及同行有長者／小朋友，預約<strong>關西機場私人專車點對點接送</strong>往往人均划算又省力。</li>
+              <li><strong>市內移動：</strong>建議每位家人準備一張 <strong>ICOCA 卡</strong>（或直接於 iPhone Apple Pay 加入電子 ICOCA，操作與香港八達通相若）。大阪地鐵<strong>御堂筋線（紅線）</strong>一條線貫穿梅田、心齋橋、難波及天王寺，極容易認。</li>
+              <li><strong>善用的士短程代步：</strong>若逛街買滿戰利品或冬夜太冷，市區短途（如心齋橋返難波或大阪城出入口）3–4人分攤的士車資非常實惠。</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Accommodation -->
+          <div class="practical-card" data-category="transport">
+            <div class="practical-card-head">
+              <div class="practical-icon icon-crimson" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/><path d="M9 9h.01M9 13h.01M9 17h.01"/></svg>
+              </div>
+              <div>
+                <h3>住宿區域與房型建議（家庭友善）</h3>
+                <div class="sub-label">視乎最終人數靈活挑選酒店或公寓式住宿</div>
+              </div>
+            </div>
+            <ul class="practical-list">
+              <li><strong>首選區域｜難波／心齋橋：</strong>往返機場直達最省時，步行即到道頓堀、黑門市場、心齋橋及御堂筋彩燈，食肆商店最密集，晚上返酒店極方便。</li>
+              <li><strong>次選區域｜梅田／大阪站：</strong>大型百貨與地下街林立，避風保暖又現代化；或選<strong>天王寺區</strong>，JR Haruka 直達且周邊環境相對清靜、性價比高。</li>
+              <li><strong>人數未定選房策略：</strong>2–3人可選標準雙床房（Twin）或三人房；若達4人或以上家庭同行，非常推薦日本連鎖<strong>公寓式酒店（如 MIMARU、Minn 等）或相連房</strong>，附設客廳、餐枱及小廚房，一家人晚上買水果宵夜相聚特別溫馨。</li>
+              <li><strong>年末訂房提示：</strong>12月26日至31日為全年最旺檔期之一，建議先鎖定<strong>「可免費取消」</strong>且鄰近地鐵升降機出口的酒店，待人數落實再作微調。</li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Weather & Clothing -->
+          <div class="practical-card" data-category="weather">
+            <div class="practical-card-head">
+              <div class="practical-icon icon-pine" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M19.07 4.93L4.93 19.07"/></svg>
+              </div>
+              <div>
+                <h3>12月底天氣與冬日衣著</h3>
+                <div class="sub-label">乾爽寒冷、室內暖氣足，洋蔥式穿法最關鍵</div>
+              </div>
+            </div>
+            <div class="weather-strip">
+              <div class="weather-stat">
+                <span class="val" style="white-space:nowrap;">3°–10°C</span>
+                <span class="lbl">平均氣溫</span>
+              </div>
+              <div class="weather-stat">
+                <span class="val" style="white-space:nowrap;">約 16:55</span>
+                <span class="lbl">日落時間</span>
+              </div>
+              <div class="weather-stat">
+                <span class="val" style="white-space:nowrap;">乾爽微風</span>
+                <span class="lbl">海灣風較大</span>
+              </div>
+            </div>
+            <ul class="practical-list">
+              <li><strong>洋蔥式三層穿法：</strong>日本地鐵、百貨與餐廳暖氣極強，切忌內裡穿得過厚難脫。建議<strong>「發熱內衣（Heattech）＋ 針織衫／抓毛絨衛衣 ＋ 防風羽絨或長身羊毛大褸」</strong>，入室內脫下外套即舒適自在。</li>
+              <li><strong>必備禦寒配件：</strong>海遊館天保山海邊、梅田藍天大廈露天頂層、臨空城及晚上賞御堂筋彩燈風勢較大，必帶<strong>頸巾、冷帽、手套</strong>，另可於便利店購買貼身暖包。</li>
+              <li><strong>鞋履與保濕：</strong>每日步行較多，務必穿已著慣的防滑舒適波鞋；日本冬日空氣乾燥，緊記隨身攜帶潤唇膏、潤手霜及保濕面霜。</li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Shopping -->
+          <div class="practical-card" data-category="shopfood">
+            <div class="practical-card-head">
+              <div class="practical-icon icon-gold" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </div>
+              <div>
+                <h3>購物退稅與年末掃貨指南</h3>
+                <div class="sub-label">藥妝百貨、Outlet 優惠與大除夕營業提醒</div>
+              </div>
+            </div>
+            <ul class="practical-list">
+              <li><strong>免稅（Tax-Free）須知：</strong>貼有免稅標誌的店舖，同日單店消費滿 <strong>¥5,000（未稅）</strong> 即可憑<strong>實體護照正本</strong>辦理退稅。藥妝及零食等消耗品會放進密封透明袋，離開日本前請勿拆封使用。</li>
+              <li><strong>分區掃貨攻略：</strong>藥妝雜貨集中在<strong>心齋橋筋、道頓堀唐吉訶德</strong>；精品美妝及玩具動漫鎖定<strong>大丸心齋橋、心齋橋 PARCO、梅田阪急及 Yodobashi 電器</strong>；名牌與運動服留待最後一日<strong>臨空城 Outlets</strong> 衝刺。</li>
+              <li><strong>年末減價與打烊時間：</strong>12月下旬已陸續展開冬季減價，但<strong>12月31日大除夕</strong>大部份市區百貨會提早至18:00關門甚至休息，重頭戲購物宜於12月26–30日內完成。</li>
+            </ul>
+          </div>
+
+          <!-- Card 5: Food -->
+          <div class="practical-card" data-category="shopfood">
+            <div class="practical-card-head">
+              <div class="practical-icon icon-crimson" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+              </div>
+              <div>
+                <h3>大阪必食冬日美食與人氣手信</h3>
+                <div class="sub-label">「食倒大阪」暖笠笠冬日必試清單</div>
+              </div>
+            </div>
+            <ul class="practical-list">
+              <li><strong>冬日暖胃正餐：</strong>道頓堀<strong>蟹道樂</strong>螃蟹全席及火鍋、黑門市場時令<strong>河豚鍋與即烤和牛</strong>、日式<strong>黑毛和牛壽喜燒／涮涮鍋</strong>，以及熱呼呼的<strong>大阪拉麵</strong>（神座白菜拉麵、一蘭等）。</li>
+              <li><strong>地道掃街小食：</strong>外脆內軟的<strong>章魚燒</strong>、即鐵板現煎的<strong>大阪燒</strong>、新世界香脆<strong>元祖串炸</strong>，還有法善寺老店「夫婦善哉」暖笠笠紅豆湯配鹽昆布。</li>
+              <li><strong>必買人氣手信：</strong><strong>Rikuro 老爺爺現烤芝士蛋糕</strong>（印有可愛聖誕／冬日烙印）、大阪名物<strong>呼吸朱古力</strong>、關西限定零食、以及機場免稅店的 <strong>ROYCE' 生朱古力</strong>與白色戀人。</li>
+            </ul>
+          </div>
+
+          <!-- Card 6: Pre-trip Tips -->
+          <div class="practical-card" data-category="tips">
+            <div class="practical-card-head">
+              <div class="practical-icon icon-pine" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <div>
+                <h3>行前準備與實用小貼士</h3>
+                <div class="sub-label">出發前清單、預約重點及旅遊必備 App</div>
+              </div>
+            </div>
+            <ul class="practical-list">
+              <li><strong>提早網上預約：</strong>12月26–31日屬旅遊大旺季，<strong>海遊館指定時段入場券</strong>、<strong>阿倍野 Harukas 300</strong>、<strong>梅田藍天大廈門票</strong>，以及熱門餐廳（蟹道樂、和牛燒肉、壽喜燒）強烈建議出發前2至4星期訂位購票。</li>
+              <li><strong>入境與上網：</strong>出發前填寫 <strong>Visit Japan Web</strong>（入境審查＋海關申報）並截圖保存；預先買定日本數據 eSIM／SIM 卡，或多人共用 Wi-Fi 蛋。</li>
+              <li><strong>現金、插頭與電壓：</strong>大部份商場支援信用卡及手機支付，但黑門市場、神社香油錢、拉麵食券機及車站行李儲物櫃仍需<strong>日圓現金</strong>（備些 ¥1,000 紙幣及 ¥100 硬幣）。日本採用兩腳扁插（100V），帶備拖板或多孔 USB 充電器更方便家庭同行。</li>
+              <li><strong>必裝實用 App：</strong><strong>Google Maps</strong>（查路線與餐廳評分）、<strong>乘換案內／Japan Transit Planner</strong>（查鐵路月台與車費）、<strong>Google Translate</strong>（相機即時翻譯日文餐牌）。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h4>大阪冬日六日遊 2026｜12月26日（六）至 12月31日（四）</h4>
+        <p>
+          祝一家人旅途平安愉快、食得盡興、買得開心！各景點開放時間、門票及年末特別安排或會隨官方最新公佈調整，出發前建議點擊各卡片內的官方網站連結再作最後確認。<br />
+          實景攝影相片來源：Wikimedia Commons 開放授權作品。
+        </p>
+      </div>
+      <a href="#top" class="back-to-top">
+        <span>返回頂部</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      /* ===== 1. Subtle Hero Winter Snowfall ===== */
+      const canvas = document.getElementById('snowCanvas');
+      const ctx = canvas.getContext('2d');
+      const snowBtn = document.getElementById('snowToggleBtn');
+      const snowText = document.getElementById('snowToggleText');
+      let snowActive = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let flakes = [];
+      let rafId = null;
+
+      function resizeCanvas() {
+        const hero = canvas.parentElement;
+        canvas.width = hero.clientWidth;
+        canvas.height = hero.clientHeight;
+        const count = Math.min(55, Math.max(24, Math.floor(canvas.width / 26)));
+        flakes = Array.from({ length: count }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 2.2 + 0.9,
+          vy: Math.random() * 0.55 + 0.25,
+          vx: (Math.random() - 0.5) * 0.35,
+          alpha: Math.random() * 0.45 + 0.18
+        }));
+      }
+
+      function renderSnow() {
+        if (!snowActive) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const f of flakes) {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 250, 240, ${f.alpha})`;
+          ctx.fill();
+          f.y += f.vy;
+          f.x += f.vx + Math.sin(f.y * 0.012) * 0.2;
+          if (f.y > canvas.height + 6) {
+            f.y = -6;
+            f.x = Math.random() * canvas.width;
+          }
+          if (f.x > canvas.width + 6) f.x = -6;
+          if (f.x < -6) f.x = canvas.width + 6;
+        }
+        rafId = requestAnimationFrame(renderSnow);
+      }
+
+      function updateSnowUI() {
+        snowBtn.setAttribute('aria-pressed', String(snowActive));
+        snowText.textContent = snowActive ? '飄雪效果：開' : '飄雪效果：關';
+        if (snowActive) {
+          resizeCanvas();
+          renderSnow();
+        } else {
+          if (rafId) cancelAnimationFrame(rafId);
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+
+      snowBtn.addEventListener('click', () => {
+        snowActive = !snowActive;
+        updateSnowUI();
+      });
+
+      window.addEventListener('resize', () => {
+        if (snowActive) resizeCanvas();
+      });
+
+      updateSnowUI();
+
+      /* ===== 2. Sticky Navigation Scroll-Spy ===== */
+      const navLinks = Array.from(document.querySelectorAll('.day-nav-link'));
+      const sections = navLinks
+        .map((link) => document.getElementById(link.dataset.target))
+        .filter(Boolean);
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              navLinks.forEach((link) => {
+                const isActive = link.dataset.target === id;
+                link.classList.toggle('active', isActive);
+                if (isActive) {
+                  link.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                }
+              });
+            }
+          });
+        },
+        { rootMargin: '-18% 0px -68% 0px', threshold: 0.01 }
+      );
+
+      sections.forEach((sec) => observer.observe(sec));
+
+      /* ===== 3. Interactive Family Checklist (localStorage) ===== */
+      const STORAGE_KEY = 'osaka_trip_2026_checked_v1';
+      let checkedSet = new Set();
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        if (Array.isArray(saved)) checkedSet = new Set(saved);
+      } catch (_) {}
+
+      const countEl = document.getElementById('checkedCount');
+      const checkBtns = document.querySelectorAll('.check-btn');
+
+      function syncChecklistUI() {
+        checkBtns.forEach((btn) => {
+          const id = btn.dataset.check;
+          const card = btn.closest('.slot-card');
+          const isChecked = checkedSet.has(id);
+          btn.classList.toggle('checked', isChecked);
+          btn.textContent = isChecked ? '✓ 已確認' : '加入清單';
+          if (card) card.classList.toggle('is-checked', isChecked);
+        });
+        if (countEl) countEl.textContent = String(checkedSet.size);
+      }
+
+      checkBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.check;
+          if (checkedSet.has(id)) {
+            checkedSet.delete(id);
+          } else {
+            checkedSet.add(id);
+          }
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(checkedSet)));
+          } catch (_) {}
+          syncChecklistUI();
+        });
+      });
+
+      syncChecklistUI();
+
+      /* ===== 4. Practical Guide Category Filter ===== */
+      const tabBtns = document.querySelectorAll('.info-tab-btn');
+      const practicalCards = document.querySelectorAll('.practical-card');
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          tabBtns.forEach((b) => b.classList.toggle('active', b === btn));
+          practicalCards.forEach((card) => {
+            const show = filter === 'all' || card.dataset.category === filter;
+            card.classList.toggle('hidden-by-filter', !show);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
